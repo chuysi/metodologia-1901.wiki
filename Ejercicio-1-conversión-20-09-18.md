@@ -1,0 +1,1 @@
+Desarrollar una aplicación que permita hacer una conversión de grados centigrados o grados farenheit °c=(°f-32)/1.8
